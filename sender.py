@@ -20,7 +20,7 @@ def send_email(recipient_email, subject, body):
     msg["To"] = recipient_email
     msg["Subject"] = subject
     msg.attach(MIMEText(body, "plain"))
-
+    print(f"📧 Sending email to {recipient_email} via {smtp_host}:{smtp_port}...")
     # Send
     try:
         with smtplib.SMTP(smtp_host, smtp_port) as server:
