@@ -36,4 +36,4 @@ def cleanup_dump_files(directory=".", max_files=7):
 
 
 if __name__ == "__main__":
-    cleanup_dump_files(directory="d:\\backup", max_files=5)
+    cleanup_dump_files(directory="d:\\backup", max_files=6)
