@@ -12,7 +12,7 @@ def send_email(recipient_email, subject, body):
     sender_email = os.environ["EMAIL_USER"]
     sender_password = os.environ["EMAIL_PASS"]
     smtp_host = os.getenv("SMTP_HOST", "smtp.gmail.com")
-    smtp_port = int(os.getenv("SMTP_PORT", "465"))
+    smtp_port = int(os.getenv("SMTP_PORT", "587"))
 
     # Build the message
     msg = MIMEMultipart()
